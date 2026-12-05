@@ -1,0 +1,90 @@
+{
+  "feature-films": [
+    {
+      "title": "Toy Story",
+      "poster": "toystory",
+      "director": "John Lasseter",
+      "releaseDate": "1995-11-19",
+      "durationMin": 81,
+      "IMDbScore": 8.3,
+      "watched": true,
+      "mainCharacters": [
+        {
+          "actorName": "Tom Hanks",
+          "characterName": "Woody"
+        },
+        {
+          "actorName": "Tim Allen",
+          "characterName": "Buzz Lightyear"
+        }
+      ]
+    },
+    {
+      "title": "Ratatouille",
+      "poster": "ratatouille",
+      "director": "Brad Bird",
+      "releaseDate": "2007-06-22",
+      "durationMin": 111,
+      "IMDbScore": 8.1,
+      "watched": true,
+      "mainCharacters": [
+        {
+          "actorName": "Patton Oswalt",
+          "characterName": "Remy"
+        },
+        {
+          "actorName": "Lou Romano",
+          "characterName": "Alfredo Linguini"
+        }
+      ]
+    },
+    {
+      "title": "Monsters University",
+      "poster": "monstersuniversity",
+      "director": "Dan Scanlon",
+      "releaseDate": "2013-06-05",
+      "durationMin": 104,
+      "IMDbScore": 7.2,
+      "watched": true,
+      "mainCharacters": [
+        {
+          "actorName": "Billy Crystal",
+          "characterName": "Michael 'Mike' Wazowski"
+        },
+        {
+          "actorName": "John Goodman",
+          "characterName": "James 'Sully' Sullivan"
+        }
+        ,
+        {
+          "actorName": "Steve Buscemi",
+          "characterName": "Randall 'Randy' Boggs"
+        }
+      ]
+    },
+    {
+      "title": "Hoppers",
+      "poster": "hoppers",
+      "director": "Daniel Chong",
+      "releaseDate": "2026-02-23",
+      "durationMin": 104,
+      "IMDbScore": 7.2,
+      "watched": false,
+      "mainCharacters": [
+        {
+          "actorName": "Piper Curda",
+          "characterName": "Mabel Tanaka"
+        },
+        {
+          "actorName": "Bobby Moynihan",
+          "characterName": "King George"
+        }
+        ,
+        {
+          "actorName": "Jon Hamm",
+          "characterName": "Jerry Generazzo"
+        }
+      ]
+    }
+  ]
+}

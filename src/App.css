@@ -1,0 +1,11 @@
+body {
+  background-color: rgb(20, 20, 20);
+}
+
+.logo {
+  height: 8rem;
+}
+
+.moviePoster {
+  height: 37rem;
+}
