@@ -9,8 +9,9 @@ const Movie = () => {
 <div className="grid grid-cols-2">
       {movies["feature-films"].map((movie) => (
         <div key={movie.title}>
-          <img className="moviePoster" src={`${movie.poster}.webp`} alt={movie.title} />
           <h2>{movie.title}</h2>
+          <img className="moviePoster" src={`${movie.poster}.webp`} alt={movie.title} />
+          
 
           <p>Släppt: {movie.releaseDate}</p>          
         </div>
