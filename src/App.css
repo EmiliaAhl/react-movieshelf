@@ -7,5 +7,5 @@ body {
 }
 
 .moviePoster {
-  height: 37rem;
+  max-height: 20rem;
 }
